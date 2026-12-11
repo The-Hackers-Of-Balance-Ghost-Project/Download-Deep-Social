@@ -3,9 +3,7 @@
  <img alt="" src="Gemini_Generated_Image_m9acslm9acslm9ac.jpeg" width=500 align="center">
 </p>
 
-Deep Social Connects to Tor and Is a Side-Client that connects to FreeTube and Primal, FreeTube is an open source desktop YouTube player built with privacy in mind.
-Use YouTube without advertisements and prevent Google from tracking you with their cookies and JavaScript.
-Available for Windows (10 and later), Mac (macOS 12 and later) & Linux thanks to Electron.
+Deep Social Connects to Cipheria and/or Tor and Is a Side-Client that is made to be like YouTube but more private and uses H.O.B accounts that connect to the users Microsoft account
 Deep Social is managed by The Hackers Of Balance Ghost Project.
 <p align="center">
  <img alt="" src="Gemini_Generated_Image_6eyi966eyi966eyi.jpeg" width=500 align="center">
